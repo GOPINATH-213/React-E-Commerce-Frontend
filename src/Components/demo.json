@@ -1,0 +1,97 @@
+[
+    {
+        "name": "Boots",
+        "price": "1499",
+        "description": "True strong shoes with gradient color",
+        "ratings": "4.2",
+        "images": [
+            {
+                "image": "5.jpg"
+            },
+            {
+                "image": "https://th.bing.com/th/id/OIP.HTPCXU0TOFrfyfqdBkHXsAHaFE?w=241&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+            }
+        ],
+        "category": "Accessories",
+        "seller": "Boat Lifestyle",
+        "stock": "150",
+        "numOfReviews": "560",
+        "createdAt": "2025-01-01T12:00:00.000Z"
+    },
+    {
+        "name": "Apple MacBook Air M2",
+        "price": "114999",
+        "description": "MacBook Air with Apple M2 chip and Retina display",
+        "ratings": "4.9",
+        "images": [
+            {
+                "image": "6.jpg"
+            },
+            {
+                "image": "https://th.bing.com/th/id/OIP.DxmIxovYssfO9qvtf7rPaQHaE7?w=249&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+            }
+        ],
+        "category": "Laptop",
+        "seller": "Apple Authorized Seller",
+        "stock": "15",
+        "numOfReviews": "75",
+        "createdAt": "2025-01-05T09:45:00.000Z"
+    },
+    {
+        "name": "Sony WH-1000XM5 earphones",
+        "price": "3499",
+        "description": "Noise cancelling wired earphones",
+        "ratings": "4.6",
+        "images": [
+            {
+                "image": "4.jpg"
+            },
+            {
+                "image": "https://th.bing.com/th/id/OIP.CjZoj9to44CMzqMxf2opXgHaHa?w=188&h=187&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+            }
+        ],
+        "category": "Electronics",
+        "seller": "Sony Center",
+        "stock": "60",
+        "numOfReviews": "210",
+        "createdAt": "2025-01-10T14:00:00.000Z"
+    },
+    {
+        "name": "Samsung Galaxy S24 Ultra",
+        "price": "11999",
+        "description": "Samsung galaxy Smart Watch with long last life",
+        "ratings": "4.7",
+        "images": [
+            {
+                "image": "2.jpg"
+            },
+            {
+                "image": "https://th.bing.com/th/id/OIP.zq94UZCdeOzN5k6lySgftQHaE8?w=241&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+            }
+        ],
+        "category": "Watch",
+        "seller": "Samsung India",
+        "stock": "40",
+        "numOfReviews": "98",
+        "createdAt": "2025-01-12T08:15:00.000Z"
+    },
+    {
+        "name": "iPhone 15 Pro",
+        "price": "129999",
+        "description": "Apple iPhone 15 Pro with A17 chip and titanium body",
+        "ratings": "4.8",
+        "images": [
+            {
+                "image": "1.jpg"
+            },
+            {
+                "image": "https://th.bing.com/th/id/OIP.P1EUAcei-1f_q7hgZ2XDTwHaJL?w=127&h=150&c=6&o=7&dpr=1.5&pid=1.7&rm=3"
+            }
+        ],
+        "category": "Mobile",
+        "seller": "Apple Store",
+        "stock": "25",
+        "numOfReviews": "120",
+        "createdAt": "2025-01-15T10:30:00.000Z"
+    }
+]
